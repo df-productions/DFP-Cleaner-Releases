@@ -5,6 +5,29 @@
     <description>Updates for DFP Cleaner, from DF Productions.</description>
     <language>en</language>
     <item>
+      <title>Version 2.5.1</title>
+      <pubDate>Thu, 03 Dec 2026 19:54:02 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>2.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>
+:root { color-scheme: light dark; }
+body { font-family: -apple-system, "Helvetica Neue", sans-serif; font-size: 13px; line-height: 1.45; margin: 0 6px 8px; }
+h2 { font-size: 15px; margin: 0.4em 0 0.4em; }
+h3 { font-size: 13px; margin: 1em 0 0.3em; }
+h4 { font-size: 12px; margin: 0.8em 0 0.2em; }
+p { margin: 0.4em 0; }
+ul, ol { margin: 0.3em 0; padding-left: 1.3em; }
+li { margin: 0.2em 0; }
+code { font-family: ui-monospace, Menlo, monospace; font-size: 12px; }
+@media (prefers-color-scheme: dark) { a { color: #79b8ff; } }
+</style>
+<h2>DFP Cleaner 2.5.1</h2>
+<p><strong>HEIC photos clean properly again on macOS 27.</strong></p>
+<ul><li>On macOS 27, a cleaned HEIC could be marked "Check failed" even though nothing personal was left in it. HEIC photos carry a note about how bright the picture gets on HDR screens, and macOS 27 now shows it; DFP Cleaner keeps that note, as it keeps the color profile, and no longer counts it as left-over information.</li></ul>]]></description>
+      <enclosure url="https://github.com/df-productions/DFP-Cleaner-Releases/releases/download/v2.5.1/DFP-Cleaner-2.5.1-2026-12-02-9695911.zip" length="5040281" type="application/octet-stream" sparkle:edSignature="d1s6FqdErk44iq0aB7CUo494wc0gGiGtNKQOa2Yhp71XMFsoE660CJLPYI2QoLS8l5hGfWemQzeRqC2aHjFVBA=="/>
+    </item>
+    <item>
       <title>Version 2.5</title>
       <pubDate>Fri, 06 Nov 2026 18:13:06 GMT</pubDate>
       <sparkle:version>7</sparkle:version>
